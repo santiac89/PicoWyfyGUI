@@ -1,0 +1,2 @@
+vc -c99 -lamiga -lreaction -lauto password_manager.c password_modal.c network_manager.c network_list.c command.c main.c -o PicoWyfyGUI
+
